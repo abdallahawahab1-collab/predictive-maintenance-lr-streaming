@@ -1,0 +1,2 @@
+event_type,axis,start_time_s,end_time_s,duration_s,max_residual,threshold_used
+ERROR,5,904.0,916.0,12.0,3.2033373499989253,1.1600008758140192
